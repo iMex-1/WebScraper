@@ -1,78 +1,88 @@
-WebScraper
+# WebScraper
 
 A lightweight Python-based web scraping toolkit.
 
-🧰 Features
+---
 
-Clone full websites or just main pages.
+## 🧰 Features
 
-Two scripts included:
+* Clone full websites or just main pages.
+* Two scripts included:
 
-site_cloner_full.py — to mirror entire site structure.
+  * `site_cloner_full.py` — mirrors the entire site structure.
+  * `site_cloner_mainpages.py` — scrapes only the main pages.
+* Simple setup and minimal dependencies.
 
-site_cloner_mainpages.py — to scrape only the main pages.
+---
 
-Simple setup, minimal dependencies.
+## ⚙️ Getting Started
 
-⚙️ Getting Started
-Prerequisites
+### Prerequisites
 
-Make sure you have Python (3.x) installed.
+* Python 3.x installed on your system.
 
-Installation
+### Installation
 
-Clone the repository and install required libraries (if any):
-
+```bash
 git clone https://github.com/iMex-1/WebScraper.git
 cd WebScraper
-# install dependencies, e.g.:
+# Install dependencies if required
 pip install -r requirements.txt
+```
 
-Usage
+### Usage
 
-To clone an entire site:
+* To clone an entire site:
 
+```bash
 python site_cloner_full.py <URL>
+```
 
+* To clone only main pages:
 
-To clone only main pages:
-
+```bash
 python site_cloner_mainpages.py <URL>
+```
 
+> Replace `<URL>` with the target website address.
 
-Replace <URL> with the target website address.
+---
 
-🎯 Use Cases
+## 🎯 Use Cases
 
-Archive websites for offline browsing.
+* Archive websites for offline browsing.
+* Extract content for data analysis or backup.
+* Educational tool to learn about site structure scraping.
 
-Extract content for data analysis or backup.
+---
 
-Educational tool to learn about site‑structure scraping.
+## 📝 Notes & Limitations
 
-📝 Notes & Limitations
+* Respect website terms of service and `robots.txt`.
+* Large websites may take significant time or resources.
+* Dynamic JavaScript-heavy sites may not work fully.
 
-Be mindful of the target website’s terms of service and robots.txt.
+---
 
-Large websites may take significant time or resources.
+## 📂 Project Structure
 
-The tool may not handle dynamic JavaScript‑heavy sites out of the box.
-
-📂 Project Structure
+```
 /WebScraper
 │  README.md
 │  site_cloner_full.py
 │  site_cloner_mainpages.py
 └── (other files)
+```
 
-🤝 Contributing
+---
+
+## 🤝 Contributing
 
 Contributions are welcome!
 
-Fork the repo.
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Submit a pull request describing your improvements.
 
-Create a new branch.
-
-Make your changes.
-
-Submit a pull request describing your improvement.
+---
